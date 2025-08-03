@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="message.css">
+</head>
+<body>
+    
+    <div class="body">
+        <div class="leftbox">
+            <div class="logo">
+                <img src="image/logo.png" alt="logo">
+            </div>
+            <div class="container"> <a href="home.php"> Home</a></div>
+            <div class="container"> <a href="search.php"> Search</a></div>
+            <div class="container"> <a href="explore.html"> Explore</a></div>
+            <div class="container"> <a href="message.html"> Messages</a></div>
+            <div class="container"> <a href="create.php"> Create Post</a></div>
+            <div class="container"> <a href="profile.php"> Profile</a></div>
+        </div>
+
+        <div class="middlebox">
+            <div class="messagebox">
+                <div class="friendlist">
+                    <div class="friend" onclick="displayChat('user1')">
+                        <div class="profile">
+                            <img src="image/profile0.jpg" alt="">
+                        </div>
+                        <div class="namebox">
+                            <div class="name">
+                                <p>user1</p>
+                            </div>
+                            <div class="username">
+                                <p>@user1</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="friend" onclick="displayChat('user2')">
+                        <div class="profile">
+                            <img src="image/profile2.jpg" alt="">
+                        </div>
+                        <div class="namebox">
+                            <div class="name">
+                                <p>user2</p>
+                            </div>
+                            <div class="username">
+                                <p>@user2</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="friend" onclick="displayChat('user3')">
+                        <div class="profile">
+                            <img src="image/profile3.jpg" alt="">
+                        </div>
+                        <div class="namebox">
+                            <div class="name">
+                                <p>user3</p>
+                            </div>
+                            <div class="username">
+                                <p>@user3</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="friend" onclick="displayChat('user4')">
+                        <div class="profile">
+                            <img src="image/profile4.jpg" alt="">
+                        </div>
+                        <div class="namebox">
+                            <div class="name">
+                                <p>user4</p>
+                            </div>
+                            <div class="username">
+                                <p>@user4</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="friend" onclick="displayChat('user5')">
+                        <div class="profile">
+                            <img src="image/profile5.jpg" alt="">
+                        </div>
+                        <div class="namebox">
+                            <div class="name">
+                                <p>user5</p>
+                            </div>
+                            <div class="username">
+                                <p>@user5</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="friend" onclick="displayChat('user6')">
+                        <div class="profile">
+                            <img src="image/profile6.jpg" alt="">
+                        </div>
+                        <div class="namebox">
+                            <div class="name">
+                                <p>user6</p>
+                            </div>
+                            <div class="username">
+                                <p>@user6</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Add more friends as needed -->
+                </div>
+
+                <!-- Message box section -->
+                <div class="message" id="chat-user1" style="display: none;">
+                    <div id="chat-messages-user1" class="chat-messages"></div>
+                    <div class="message-input">
+                        <input type="text" id="message-input-user1" placeholder="Type your message...">
+                        <button onclick="sendMessage('user1')">Send</button>
+                    </div>
+                </div>
+
+                <div class="message" id="chat-user2" style="display: none;">
+                    <div id="chat-messages-user2" class="chat-messages"></div>
+                    <div class="message-input">
+                        <input type="text" id="message-input-user2" placeholder="Type your message...">
+                        <button onclick="sendMessage('user2')">Send</button>
+                    </div>
+                </div>
+
+                <div class="message" id="chat-user3" style="display: none;">
+                    <div id="chat-messages-user3" class="chat-messages"></div>
+                    <div class="message-input">
+                        <input type="text" id="message-input-user3" placeholder="Type your message...">
+                        <button onclick="sendMessage('user3')">Send</button>
+                    </div>
+                </div>
+
+                <div class="message" id="chat-user4" style="display: none;">
+                    <div id="chat-messages-user4" class="chat-messages"></div>
+                    <div class="message-input">
+                        <input type="text" id="message-input-user4" placeholder="Type your message...">
+                        <button onclick="sendMessage('user4')">Send</button>
+                    </div>
+                </div>
+
+                <div class="message" id="chat-user5" style="display: none;">
+                    <div id="chat-messages-user5" class="chat-messages"></div>
+                    <div class="message-input">
+                        <input type="text" id="message-input-user5" placeholder="Type your message...">
+                        <button onclick="sendMessage('user5')">Send</button>
+                    </div>
+                </div>
+
+                <div class="message" id="chat-user6" style="display: none;">
+                    <div id="chat-messages-user6" class="chat-messages"></div>
+                    <div class="message-input">
+                        <input type="text" id="message-input-user6" placeholder="Type your message...">
+                        <button onclick="sendMessage('user6')">Send</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+  
+    <script>
+        // Sample chat data (replace with actual data or fetch from server)
+        const chatData = {
+            'user1': [
+                { sender: 'user1', message: 'Hello there!' },
+                { sender: 'You', message: 'Hi! How are you?' }
+            ],
+            'user2': [
+                { sender: 'user2', message: 'Hey!' },
+                { sender: 'You', message: 'Hello! How can I help you?' }
+            ],
+            'user3': [
+                { sender: 'user3', message: 'Hi!' },
+                { sender: 'You', message: 'How are you doing?' }
+            ],
+            'user4': [
+                { sender: 'user4', message: 'Hello!' },
+                { sender: 'You', message: 'Nice to see you!' }
+            ],
+            'user5': [
+                { sender: 'user5', message: 'Hey there!' },
+                { sender: 'You', message: 'What are you up to?' }
+            ],
+            'user6': [
+                { sender: 'user6', message: 'Hello!' },
+                { sender: 'You', message: 'How have you been?' }
+            ]
+        };
+
+        // Function to display chat messages for a user
+        function displayChat(user) {
+            // Hide all message boxes
+            const allMessages = document.querySelectorAll('.message');
+            allMessages.forEach(msg => {
+                msg.style.display = 'none';
+            });
+
+            // Show the selected user's chat box
+            const chatBox = document.getElementById(`chat-${user}`);
+            if (chatBox) {
+                chatBox.style.display = 'block';
+            }
+
+            // Display existing messages
+            const chatMessages = document.getElementById(`chat-messages-${user}`);
+            chatMessages.innerHTML = ''; // Clear previous messages
+            chatData[user].forEach(msg => {
+                const messageElement = document.createElement('div');
+                messageElement.classList.add('message-item');
+                messageElement.innerHTML = `<strong>${msg.sender}:</strong> ${msg.message}`;
+                chatMessages.appendChild(messageElement);
+            });
+        }
+
+        // Function to send a message
+        function sendMessage(user) {
+            const messageInput = document.getElementById(`message-input-${user}`);
+            const message = messageInput.value.trim();
+            if (message !== '') {
+                // Add the message to the chat data
+                chatData[user].push({ sender: 'You', message: message });
+
+                // Display the updated chat
+                displayChat(user);
+
+                // Clear the message input
+                messageInput.value = '';
+            }
+        }
+    </script>
+</body>
+</html>

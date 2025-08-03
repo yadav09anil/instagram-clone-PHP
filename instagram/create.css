@@ -1,0 +1,157 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.body{
+    display: flex   ;
+    background-color: rgba(218, 218, 218, 0.484);
+}
+
+.leftbox{
+    background-color: rgba(0, 0, 0, 1);
+    height: 100%;
+   width: 230px;
+   position: fixed;
+   
+   
+}
+
+.logo{
+    height: 100px;
+    width: 230px;
+    background-color: rgb(255, 255, 255);
+}
+
+.logo img{
+    height: 100px ;
+    width: 230px;
+}
+
+.container{
+    height: 30px;
+    width: 180px;   
+    margin-left: 15px;
+    padding-right: 20px;
+    padding-top: 10px;
+    border-radius: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.container:hover{
+    background-color: rgba(150, 149, 149, 0.719);
+    text-decoration: none;
+}
+
+.container a{
+    color: white;
+    font-size: 18px;
+    font-weight: bolder;
+   text-decoration: none;
+} 
+
+.middlebox{
+margin-left: 230px;
+/* background-color: aqua; */
+height: 1100px;
+width: 1100px;
+padding: 20px 25px 20px 25px;
+
+}
+
+.postbody{
+
+    height: 400px;
+    width: 1000px;
+    background-color: rgba(166, 166, 166, 0.658);
+    margin-left: 30px;
+    border-radius: 30px;
+
+}
+
+.head{
+
+    height: 50px;
+    width: 1000px;
+    background-color: #45a049;
+    border-radius: 30px;
+    padding-top: 10px;
+
+}
+
+.head h4{
+    font-size: 34px;
+    text-align: center;
+    color: white;
+    
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+form {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-top: 40px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+form input[type="text"],
+form input[type="file"],
+form input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    box-sizing: border-box;
+    font-size: 18px;
+}
+
+form input[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;    
+}
+
+form input[type="submit"]:hover {
+    background-color: #45a049;
+}
+ 
+
+.image-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.image-container img {
+    margin-right: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.image-container p {
+    font-size: 16px;
+    color: #555;
+}
+
+
+

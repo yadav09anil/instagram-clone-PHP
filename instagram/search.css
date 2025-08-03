@@ -1,0 +1,171 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.body{
+    display: flex   ;
+}
+
+.leftbox{
+    background-color: rgba(0, 0, 0, 1);
+    height: 100%;
+   width: 230px;
+   position: fixed;
+   
+}
+
+.logo{
+    height: 100px;
+    width: 230px;
+    background-color: rgb(255, 255, 255);
+}
+
+.logo img{
+    height: 100px ;
+    width: 230px;
+}
+
+.container{
+    height: 30px;
+    width: 180px;   
+    margin-left: 15px;
+    padding-right: 20px;
+    padding-top: 10px;
+    border-radius: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.container:hover{
+    background-color: rgba(150, 149, 149, 0.719);
+    text-decoration: none;
+}
+
+.container a{
+    color: white;
+    font-size: 18px;
+    font-weight: bolder;
+   text-decoration: none;
+} 
+
+.middlebox{
+margin-left: 230px;
+/* background-color: aqua; */
+height: 600px;
+width: 1100px;
+padding: 20px 25px 20px 25px;
+
+}
+.searchbox{
+    height: 550px;
+    width: 900px;
+    background-color: rgba(230, 231, 230, 0.473);
+    margin-left: 80px;
+    border-radius: 40px;
+    padding-top: 30px;
+    box-shadow: 2px 4px 6px rgba(0, 0, 0, 1);
+    
+}
+
+.searchtop{
+    margin-left: 20px;
+    color: black;
+}
+.searchmid{
+    height: 45px;
+    width: 800px;
+    /* background-color: rgb(226, 8, 8,.6); */
+    background-color: white;
+    margin-top: 20px;
+   border-radius: 20px;
+   margin-left: 30px;
+     
+}
+
+.searchmid input{
+    height: 45px;
+    width: 600px;
+    background-color: white;
+    margin-left: 30px;
+    border: none;
+    font-size: 20px;
+    text-align: center;
+}
+
+.searchmid ::placeholder{
+    color: black;
+    font-weight: 600;
+}
+
+ 
+.searchmid button{
+     height: 45px;
+     width: 110px;
+         border: 1px solid black;
+         border-radius: 30px;
+         font-size: 15px;
+         font-weight: 700;
+         margin-left: 50px;
+         /* box-shadow: 2px 2px 2px black; */
+     
+}
+
+.searchmid button:hover{
+    cursor:pointer;
+    background-color: rgb(209, 209, 209);
+}
+
+.searchbottom{
+    height: 300px;
+    width: 600px;
+    /* background-color: rgba(230, 231, 230, 0.473); */
+    margin-left: 60px;
+    margin-top:20px;
+
+}
+
+.searchresult{
+    height: 60px;
+    width: 600px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    border-radius: 25px;
+}
+
+.profile{
+    height: 60px;
+    width: 60px;
+    background-color: rgb(216, 84, 32);
+    border-radius: 30px;
+}
+
+.profile img{
+    height: 60px;
+    width: 60px;
+    background-color: rgb(216, 84, 32);
+    border-radius: 30px;
+}
+
+.username{
+    height: 20px;
+    width: 300px;
+    background-color: rgb(255, 255, 255);
+    margin-top: 20px;
+    margin-left: 10px;
+    display: flex;
+}
+
+.username h3{
+    font-size: 20px;
+    /* background-color: yellow; */
+}
+
+.username h4{
+    font-size: 15px;
+    /* background-color: red; */
+    padding-top: 4px;
+    margin-left: 20px;
+}
